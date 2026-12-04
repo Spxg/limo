@@ -901,7 +901,7 @@ dependencies = [
 [[package]]
 name = "deno_v8"
 version = "0.3.0"
-source = "git+https://github.com/lexmount/moli.git?tag=v1.1.27#bb1ae62f4313c536cf87a95c0f8e9d3e4a38bcbd"
+source = "git+https://github.com/lexmount/moli.git?tag=v1.1.30#683a6faa1708841dcc7f6e641bf4b0f57d81489e"
 dependencies = [
  "v8",
  "v8x",
@@ -1270,7 +1270,7 @@ dependencies = [
 [[package]]
 name = "fontique"
 version = "0.11.0"
-source = "git+https://github.com/lexmount/parley?rev=a18cfc3ba6638d44ff0d0c9ce7b0b3396b42e8cf#a18cfc3ba6638d44ff0d0c9ce7b0b3396b42e8cf"
+source = "git+https://github.com/lexmount/parley?rev=b456e278105eccf378fdbdb5cd1bcbffdc430c58#b456e278105eccf378fdbdb5cd1bcbffdc430c58"
 dependencies = [
  "hashbrown 0.17.1",
  "linebender_resource_handle",
@@ -1281,7 +1281,7 @@ dependencies = [
  "objc2-foundation",
  "parlance",
  "read-fonts",
- "roxmltree 0.21.1",
+ "roxmltree 0.21.2",
  "smallvec",
  "windows",
  "windows-core",
@@ -1541,7 +1541,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "456a1a377e608e555d22ddab27ac0114bc7a7b4199078108e34c2aeae6c9b130"
 dependencies = [
  "log",
- "markup5ever 0.40.0",
+ "markup5ever",
  "memchr",
 ]
 
@@ -1933,21 +1933,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "jpeg-decoder"
-version = "0.3.2"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "00810f1d8b74be64b13dbf3db89ac67740615d6c891f0e7b6179326533011a07"
-dependencies = [
- "rayon",
-]
-
-[[package]]
-name = "jpeg-encoder"
-version = "0.6.1"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "b454d911ac55068f53495488d8ccd0646eaa540c033a28ee15b07838afafb01f"
-
-[[package]]
 name = "js-sys"
 version = "0.3.107"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -2013,6 +1998,14 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "b5b646652bf6661599e1da8901b3b9522896f01e736bad5f723fe7a3a27f899d"
 
 [[package]]
+name = "libjpeg-turbo-rs"
+version = "0.9.0"
+source = "git+https://github.com/lexmount/libjpeg-turbo-rs?rev=82a1375407abda75ffc31ee0dad5920bc219d84e#82a1375407abda75ffc31ee0dad5920bc219d84e"
+dependencies = [
+ "thiserror",
+]
+
+[[package]]
 name = "libloading"
 version = "0.8.9"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -2063,7 +2056,7 @@ dependencies = [
 
 [[package]]
 name = "limo"
-version = "0.1.2"
+version = "0.1.3"
 dependencies = [
  "anyhow",
  "axum",
@@ -2144,24 +2137,13 @@ dependencies = [
 
 [[package]]
 name = "markup5ever"
-version = "0.39.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "7122d987ec5f704ee56f6e5b41a7d93722e9aae27ae07cafa4036c4d3f9757de"
-dependencies = [
- "log",
- "tendril",
- "web_atoms 0.2.3",
-]
-
-[[package]]
-name = "markup5ever"
 version = "0.40.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "0ab3dc68ac4a0f5719e560136778c1ee716e296030d75dbd4484e37e39e3a842"
 dependencies = [
  "log",
  "tendril",
- "web_atoms 0.3.0",
+ "web_atoms",
 ]
 
 [[package]]
@@ -2231,12 +2213,15 @@ dependencies = [
 [[package]]
 name = "moli-action-window"
 version = "0.1.0"
-source = "git+https://github.com/lexmount/moli.git?tag=v1.1.27#bb1ae62f4313c536cf87a95c0f8e9d3e4a38bcbd"
+source = "git+https://github.com/lexmount/moli.git?tag=v1.1.30#683a6faa1708841dcc7f6e641bf4b0f57d81489e"
+dependencies = [
+ "moli-input",
+]
 
 [[package]]
 name = "moli-broadcast-channel"
 version = "0.1.0"
-source = "git+https://github.com/lexmount/moli.git?tag=v1.1.27#bb1ae62f4313c536cf87a95c0f8e9d3e4a38bcbd"
+source = "git+https://github.com/lexmount/moli.git?tag=v1.1.30#683a6faa1708841dcc7f6e641bf4b0f57d81489e"
 dependencies = [
  "moli-storage-key",
  "parking_lot",
@@ -2245,9 +2230,10 @@ dependencies = [
 [[package]]
 name = "moli-browser-profile"
 version = "0.1.0"
-source = "git+https://github.com/lexmount/moli.git?tag=v1.1.27#bb1ae62f4313c536cf87a95c0f8e9d3e4a38bcbd"
+source = "git+https://github.com/lexmount/moli.git?tag=v1.1.30#683a6faa1708841dcc7f6e641bf4b0f57d81489e"
 dependencies = [
  "anyhow",
+ "icu_locale_core",
  "moli-cookie-cache",
  "serde",
  "serde_json",
@@ -2256,7 +2242,7 @@ dependencies = [
 [[package]]
 name = "moli-canvas"
 version = "0.1.0"
-source = "git+https://github.com/lexmount/moli.git?tag=v1.1.27#bb1ae62f4313c536cf87a95c0f8e9d3e4a38bcbd"
+source = "git+https://github.com/lexmount/moli.git?tag=v1.1.30#683a6faa1708841dcc7f6e641bf4b0f57d81489e"
 dependencies = [
  "base64 0.22.1",
  "font8x8",
@@ -2267,7 +2253,7 @@ dependencies = [
 [[package]]
 name = "moli-charset-parser"
 version = "0.1.0"
-source = "git+https://github.com/lexmount/moli.git?tag=v1.1.27#bb1ae62f4313c536cf87a95c0f8e9d3e4a38bcbd"
+source = "git+https://github.com/lexmount/moli.git?tag=v1.1.30#683a6faa1708841dcc7f6e641bf4b0f57d81489e"
 dependencies = [
  "encoding_rs",
  "html5ever",
@@ -2276,12 +2262,12 @@ dependencies = [
 [[package]]
 name = "moli-command-types"
 version = "0.1.0"
-source = "git+https://github.com/lexmount/moli.git?tag=v1.1.27#bb1ae62f4313c536cf87a95c0f8e9d3e4a38bcbd"
+source = "git+https://github.com/lexmount/moli.git?tag=v1.1.30#683a6faa1708841dcc7f6e641bf4b0f57d81489e"
 
 [[package]]
 name = "moli-content-type"
 version = "0.1.0"
-source = "git+https://github.com/lexmount/moli.git?tag=v1.1.27#bb1ae62f4313c536cf87a95c0f8e9d3e4a38bcbd"
+source = "git+https://github.com/lexmount/moli.git?tag=v1.1.30#683a6faa1708841dcc7f6e641bf4b0f57d81489e"
 dependencies = [
  "data-url",
 ]
@@ -2289,7 +2275,7 @@ dependencies = [
 [[package]]
 name = "moli-cookie-cache"
 version = "0.1.0"
-source = "git+https://github.com/lexmount/moli.git?tag=v1.1.27#bb1ae62f4313c536cf87a95c0f8e9d3e4a38bcbd"
+source = "git+https://github.com/lexmount/moli.git?tag=v1.1.30#683a6faa1708841dcc7f6e641bf4b0f57d81489e"
 dependencies = [
  "anyhow",
  "cookie",
@@ -2304,7 +2290,7 @@ dependencies = [
 [[package]]
 name = "moli-cookie-db"
 version = "0.1.0"
-source = "git+https://github.com/lexmount/moli.git?tag=v1.1.27#bb1ae62f4313c536cf87a95c0f8e9d3e4a38bcbd"
+source = "git+https://github.com/lexmount/moli.git?tag=v1.1.30#683a6faa1708841dcc7f6e641bf4b0f57d81489e"
 dependencies = [
  "moli-cookie-jar",
  "moli-sqlite",
@@ -2317,7 +2303,7 @@ dependencies = [
 [[package]]
 name = "moli-cookie-jar"
 version = "0.1.0"
-source = "git+https://github.com/lexmount/moli.git?tag=v1.1.27#bb1ae62f4313c536cf87a95c0f8e9d3e4a38bcbd"
+source = "git+https://github.com/lexmount/moli.git?tag=v1.1.30#683a6faa1708841dcc7f6e641bf4b0f57d81489e"
 dependencies = [
  "moli-cookie-store",
  "moli-header-field",
@@ -2332,7 +2318,7 @@ dependencies = [
 [[package]]
 name = "moli-cookie-store"
 version = "0.22.1"
-source = "git+https://github.com/lexmount/moli.git?tag=v1.1.27#bb1ae62f4313c536cf87a95c0f8e9d3e4a38bcbd"
+source = "git+https://github.com/lexmount/moli.git?tag=v1.1.30#683a6faa1708841dcc7f6e641bf4b0f57d81489e"
 dependencies = [
  "cookie",
  "document-features",
@@ -2345,15 +2331,18 @@ dependencies = [
 [[package]]
 name = "moli-core"
 version = "0.1.0"
-source = "git+https://github.com/lexmount/moli.git?tag=v1.1.27#bb1ae62f4313c536cf87a95c0f8e9d3e4a38bcbd"
+source = "git+https://github.com/lexmount/moli.git?tag=v1.1.30#683a6faa1708841dcc7f6e641bf4b0f57d81489e"
 dependencies = [
  "anyhow",
  "bytes",
+ "http",
  "moli-browser-profile",
  "moli-cookie-db",
  "moli-cookie-jar",
  "moli-dom",
  "moli-fetch",
+ "moli-file-api",
+ "moli-header-field",
  "moli-page-types",
  "moli-parser",
  "moli-renderer-v8",
@@ -2365,6 +2354,8 @@ dependencies = [
  "moli-web-mime",
  "moli-web-storage",
  "parking_lot",
+ "percent-encoding 2.3.2 (registry+https://github.com/rust-lang/crates.io-index)",
+ "sanitize-filename",
  "serde",
  "serde_json",
  "tempfile",
@@ -2377,7 +2368,7 @@ dependencies = [
 [[package]]
 name = "moli-crypto"
 version = "0.1.0"
-source = "git+https://github.com/lexmount/moli.git?tag=v1.1.27#bb1ae62f4313c536cf87a95c0f8e9d3e4a38bcbd"
+source = "git+https://github.com/lexmount/moli.git?tag=v1.1.30#683a6faa1708841dcc7f6e641bf4b0f57d81489e"
 dependencies = [
  "aws-lc-rs",
  "openssl",
@@ -2386,7 +2377,7 @@ dependencies = [
 [[package]]
 name = "moli-csp"
 version = "0.1.0"
-source = "git+https://github.com/lexmount/moli.git?tag=v1.1.27#bb1ae62f4313c536cf87a95c0f8e9d3e4a38bcbd"
+source = "git+https://github.com/lexmount/moli.git?tag=v1.1.30#683a6faa1708841dcc7f6e641bf4b0f57d81489e"
 dependencies = [
  "base64 0.22.1",
  "content-security-policy",
@@ -2401,11 +2392,12 @@ dependencies = [
 [[package]]
 name = "moli-css-parse"
 version = "0.1.0"
-source = "git+https://github.com/lexmount/moli.git?tag=v1.1.27#bb1ae62f4313c536cf87a95c0f8e9d3e4a38bcbd"
+source = "git+https://github.com/lexmount/moli.git?tag=v1.1.30#683a6faa1708841dcc7f6e641bf4b0f57d81489e"
 dependencies = [
  "cssparser",
  "euclid",
  "stylo",
+ "stylo_static_prefs",
  "stylo_traits",
  "unicode-case-mapping",
  "url",
@@ -2414,7 +2406,7 @@ dependencies = [
 [[package]]
 name = "moli-curl"
 version = "0.1.0"
-source = "git+https://github.com/lexmount/moli.git?tag=v1.1.27#bb1ae62f4313c536cf87a95c0f8e9d3e4a38bcbd"
+source = "git+https://github.com/lexmount/moli.git?tag=v1.1.30#683a6faa1708841dcc7f6e641bf4b0f57d81489e"
 dependencies = [
  "anyhow",
  "cidr",
@@ -2433,7 +2425,7 @@ dependencies = [
 [[package]]
 name = "moli-disk-pool"
 version = "0.1.0"
-source = "git+https://github.com/lexmount/moli.git?tag=v1.1.27#bb1ae62f4313c536cf87a95c0f8e9d3e4a38bcbd"
+source = "git+https://github.com/lexmount/moli.git?tag=v1.1.30#683a6faa1708841dcc7f6e641bf4b0f57d81489e"
 dependencies = [
  "parking_lot",
  "tempfile",
@@ -2442,7 +2434,7 @@ dependencies = [
 [[package]]
 name = "moli-dns-resolver"
 version = "0.1.0"
-source = "git+https://github.com/lexmount/moli.git?tag=v1.1.27#bb1ae62f4313c536cf87a95c0f8e9d3e4a38bcbd"
+source = "git+https://github.com/lexmount/moli.git?tag=v1.1.30#683a6faa1708841dcc7f6e641bf4b0f57d81489e"
 dependencies = [
  "crossbeam-channel",
  "parking_lot",
@@ -2451,8 +2443,9 @@ dependencies = [
 [[package]]
 name = "moli-dom"
 version = "0.1.0"
-source = "git+https://github.com/lexmount/moli.git?tag=v1.1.27#bb1ae62f4313c536cf87a95c0f8e9d3e4a38bcbd"
+source = "git+https://github.com/lexmount/moli.git?tag=v1.1.30#683a6faa1708841dcc7f6e641bf4b0f57d81489e"
 dependencies = [
+ "cssparser",
  "html5ever",
  "indexmap",
  "moli-css-parse",
@@ -2460,12 +2453,14 @@ dependencies = [
  "moli-html-input-temporal",
  "moli-html-input-type",
  "moli-html2md",
+ "parking_lot",
  "percent-encoding 2.3.2 (registry+https://github.com/rust-lang/crates.io-index)",
  "selectors",
  "serde",
  "serde_json",
  "servo_arc",
  "strum",
+ "stylo",
  "thin-vec",
  "url",
 ]
@@ -2473,7 +2468,7 @@ dependencies = [
 [[package]]
 name = "moli-encoding"
 version = "0.1.0"
-source = "git+https://github.com/lexmount/moli.git?tag=v1.1.27#bb1ae62f4313c536cf87a95c0f8e9d3e4a38bcbd"
+source = "git+https://github.com/lexmount/moli.git?tag=v1.1.30#683a6faa1708841dcc7f6e641bf4b0f57d81489e"
 dependencies = [
  "encoding_rs",
  "moli-charset-parser",
@@ -2485,7 +2480,7 @@ dependencies = [
 [[package]]
 name = "moli-encoding-detector"
 version = "0.1.0"
-source = "git+https://github.com/lexmount/moli.git?tag=v1.1.27#bb1ae62f4313c536cf87a95c0f8e9d3e4a38bcbd"
+source = "git+https://github.com/lexmount/moli.git?tag=v1.1.30#683a6faa1708841dcc7f6e641bf4b0f57d81489e"
 dependencies = [
  "compact-enc-det",
  "encoding_rs",
@@ -2494,7 +2489,7 @@ dependencies = [
 [[package]]
 name = "moli-fetch"
 version = "0.1.0"
-source = "git+https://github.com/lexmount/moli.git?tag=v1.1.27#bb1ae62f4313c536cf87a95c0f8e9d3e4a38bcbd"
+source = "git+https://github.com/lexmount/moli.git?tag=v1.1.30#683a6faa1708841dcc7f6e641bf4b0f57d81489e"
 dependencies = [
  "anyhow",
  "bytes",
@@ -2531,7 +2526,7 @@ dependencies = [
 [[package]]
 name = "moli-fetch-types"
 version = "0.1.0"
-source = "git+https://github.com/lexmount/moli.git?tag=v1.1.27#bb1ae62f4313c536cf87a95c0f8e9d3e4a38bcbd"
+source = "git+https://github.com/lexmount/moli.git?tag=v1.1.30#683a6faa1708841dcc7f6e641bf4b0f57d81489e"
 dependencies = [
  "moli-web-mime",
  "serde",
@@ -2542,7 +2537,7 @@ dependencies = [
 [[package]]
 name = "moli-file-api"
 version = "0.1.0"
-source = "git+https://github.com/lexmount/moli.git?tag=v1.1.27#bb1ae62f4313c536cf87a95c0f8e9d3e4a38bcbd"
+source = "git+https://github.com/lexmount/moli.git?tag=v1.1.30#683a6faa1708841dcc7f6e641bf4b0f57d81489e"
 dependencies = [
  "base64 0.22.1",
  "encoding_rs",
@@ -2555,7 +2550,7 @@ dependencies = [
 [[package]]
 name = "moli-geometry"
 version = "0.1.0"
-source = "git+https://github.com/lexmount/moli.git?tag=v1.1.27#bb1ae62f4313c536cf87a95c0f8e9d3e4a38bcbd"
+source = "git+https://github.com/lexmount/moli.git?tag=v1.1.30#683a6faa1708841dcc7f6e641bf4b0f57d81489e"
 dependencies = [
  "dragonbox_ecma",
  "moli-css-parse",
@@ -2564,7 +2559,7 @@ dependencies = [
 [[package]]
 name = "moli-header-field"
 version = "0.1.0"
-source = "git+https://github.com/lexmount/moli.git?tag=v1.1.27#bb1ae62f4313c536cf87a95c0f8e9d3e4a38bcbd"
+source = "git+https://github.com/lexmount/moli.git?tag=v1.1.30#683a6faa1708841dcc7f6e641bf4b0f57d81489e"
 dependencies = [
  "anyhow",
  "serde",
@@ -2573,7 +2568,7 @@ dependencies = [
 [[package]]
 name = "moli-history"
 version = "0.1.0"
-source = "git+https://github.com/lexmount/moli.git?tag=v1.1.27#bb1ae62f4313c536cf87a95c0f8e9d3e4a38bcbd"
+source = "git+https://github.com/lexmount/moli.git?tag=v1.1.30#683a6faa1708841dcc7f6e641bf4b0f57d81489e"
 dependencies = [
  "moli-session-history",
  "moli-structured-clone",
@@ -2582,7 +2577,7 @@ dependencies = [
 [[package]]
 name = "moli-html-input-temporal"
 version = "0.1.0"
-source = "git+https://github.com/lexmount/moli.git?tag=v1.1.27#bb1ae62f4313c536cf87a95c0f8e9d3e4a38bcbd"
+source = "git+https://github.com/lexmount/moli.git?tag=v1.1.30#683a6faa1708841dcc7f6e641bf4b0f57d81489e"
 dependencies = [
  "time",
 ]
@@ -2590,7 +2585,7 @@ dependencies = [
 [[package]]
 name = "moli-html-input-type"
 version = "0.1.0"
-source = "git+https://github.com/lexmount/moli.git?tag=v1.1.27#bb1ae62f4313c536cf87a95c0f8e9d3e4a38bcbd"
+source = "git+https://github.com/lexmount/moli.git?tag=v1.1.30#683a6faa1708841dcc7f6e641bf4b0f57d81489e"
 dependencies = [
  "strum",
 ]
@@ -2598,7 +2593,7 @@ dependencies = [
 [[package]]
 name = "moli-html2md"
 version = "0.1.0"
-source = "git+https://github.com/lexmount/moli.git?tag=v1.1.27#bb1ae62f4313c536cf87a95c0f8e9d3e4a38bcbd"
+source = "git+https://github.com/lexmount/moli.git?tag=v1.1.30#683a6faa1708841dcc7f6e641bf4b0f57d81489e"
 dependencies = [
  "icu_properties",
 ]
@@ -2606,11 +2601,12 @@ dependencies = [
 [[package]]
 name = "moli-http-cache"
 version = "0.1.0"
-source = "git+https://github.com/lexmount/moli.git?tag=v1.1.27#bb1ae62f4313c536cf87a95c0f8e9d3e4a38bcbd"
+source = "git+https://github.com/lexmount/moli.git?tag=v1.1.30#683a6faa1708841dcc7f6e641bf4b0f57d81489e"
 dependencies = [
  "anyhow",
  "httpdate",
  "moli-header-field",
+ "parking_lot",
  "rustc-hash 2.1.1",
  "serde",
  "serde_json",
@@ -2621,12 +2617,13 @@ dependencies = [
 [[package]]
 name = "moli-image"
 version = "0.1.0"
-source = "git+https://github.com/lexmount/moli.git?tag=v1.1.27#bb1ae62f4313c536cf87a95c0f8e9d3e4a38bcbd"
+source = "git+https://github.com/lexmount/moli.git?tag=v1.1.30#683a6faa1708841dcc7f6e641bf4b0f57d81489e"
 dependencies = [
  "image",
- "jpeg-decoder",
- "jpeg-encoder",
+ "libjpeg-turbo-rs",
+ "moli-system-fonts",
  "png",
+ "roxmltree 0.21.2",
  "thiserror",
  "usvg",
  "xmlparser",
@@ -2635,7 +2632,7 @@ dependencies = [
 [[package]]
 name = "moli-import-map"
 version = "0.1.0"
-source = "git+https://github.com/lexmount/moli.git?tag=v1.1.27#bb1ae62f4313c536cf87a95c0f8e9d3e4a38bcbd"
+source = "git+https://github.com/lexmount/moli.git?tag=v1.1.30#683a6faa1708841dcc7f6e641bf4b0f57d81489e"
 dependencies = [
  "import_map",
  "serde_json",
@@ -2645,7 +2642,7 @@ dependencies = [
 [[package]]
 name = "moli-indexeddb"
 version = "0.1.0"
-source = "git+https://github.com/lexmount/moli.git?tag=v1.1.27#bb1ae62f4313c536cf87a95c0f8e9d3e4a38bcbd"
+source = "git+https://github.com/lexmount/moli.git?tag=v1.1.30#683a6faa1708841dcc7f6e641bf4b0f57d81489e"
 dependencies = [
  "moli-crypto",
  "moli-file-api",
@@ -2661,7 +2658,7 @@ dependencies = [
 [[package]]
 name = "moli-indexeddb-types"
 version = "0.1.0"
-source = "git+https://github.com/lexmount/moli.git?tag=v1.1.27#bb1ae62f4313c536cf87a95c0f8e9d3e4a38bcbd"
+source = "git+https://github.com/lexmount/moli.git?tag=v1.1.30#683a6faa1708841dcc7f6e641bf4b0f57d81489e"
 dependencies = [
  "moli-sqlite",
  "rusqlite",
@@ -2671,9 +2668,14 @@ dependencies = [
 ]
 
 [[package]]
+name = "moli-input"
+version = "0.1.0"
+source = "git+https://github.com/lexmount/moli.git?tag=v1.1.30#683a6faa1708841dcc7f6e641bf4b0f57d81489e"
+
+[[package]]
 name = "moli-inspector-json"
 version = "0.1.0"
-source = "git+https://github.com/lexmount/moli.git?tag=v1.1.27#bb1ae62f4313c536cf87a95c0f8e9d3e4a38bcbd"
+source = "git+https://github.com/lexmount/moli.git?tag=v1.1.30#683a6faa1708841dcc7f6e641bf4b0f57d81489e"
 dependencies = [
  "serde",
  "serde_json",
@@ -2682,7 +2684,7 @@ dependencies = [
 [[package]]
 name = "moli-layout"
 version = "0.1.0"
-source = "git+https://github.com/lexmount/moli.git?tag=v1.1.27#bb1ae62f4313c536cf87a95c0f8e9d3e4a38bcbd"
+source = "git+https://github.com/lexmount/moli.git?tag=v1.1.30#683a6faa1708841dcc7f6e641bf4b0f57d81489e"
 dependencies = [
  "brotlic",
  "euclid",
@@ -2693,18 +2695,20 @@ dependencies = [
  "moli-trace",
  "parley",
  "read-fonts",
+ "slotmap",
  "stylo",
  "stylo_taffy",
  "taffy",
  "thiserror",
  "tracing",
+ "unicode-segmentation",
  "wuff",
 ]
 
 [[package]]
 name = "moli-local-executor"
 version = "0.1.0"
-source = "git+https://github.com/lexmount/moli.git?tag=v1.1.27#bb1ae62f4313c536cf87a95c0f8e9d3e4a38bcbd"
+source = "git+https://github.com/lexmount/moli.git?tag=v1.1.30#683a6faa1708841dcc7f6e641bf4b0f57d81489e"
 dependencies = [
  "tokio",
 ]
@@ -2712,7 +2716,7 @@ dependencies = [
 [[package]]
 name = "moli-message-port"
 version = "0.1.0"
-source = "git+https://github.com/lexmount/moli.git?tag=v1.1.27#bb1ae62f4313c536cf87a95c0f8e9d3e4a38bcbd"
+source = "git+https://github.com/lexmount/moli.git?tag=v1.1.30#683a6faa1708841dcc7f6e641bf4b0f57d81489e"
 dependencies = [
  "parking_lot",
 ]
@@ -2720,7 +2724,7 @@ dependencies = [
 [[package]]
 name = "moli-module-script-tree"
 version = "0.1.0"
-source = "git+https://github.com/lexmount/moli.git?tag=v1.1.27#bb1ae62f4313c536cf87a95c0f8e9d3e4a38bcbd"
+source = "git+https://github.com/lexmount/moli.git?tag=v1.1.30#683a6faa1708841dcc7f6e641bf4b0f57d81489e"
 dependencies = [
  "url",
 ]
@@ -2728,7 +2732,7 @@ dependencies = [
 [[package]]
 name = "moli-module-syntax"
 version = "0.1.0"
-source = "git+https://github.com/lexmount/moli.git?tag=v1.1.27#bb1ae62f4313c536cf87a95c0f8e9d3e4a38bcbd"
+source = "git+https://github.com/lexmount/moli.git?tag=v1.1.30#683a6faa1708841dcc7f6e641bf4b0f57d81489e"
 dependencies = [
  "oxc_allocator",
  "oxc_ast",
@@ -2740,7 +2744,7 @@ dependencies = [
 [[package]]
 name = "moli-multipart"
 version = "0.1.0"
-source = "git+https://github.com/lexmount/moli.git?tag=v1.1.27#bb1ae62f4313c536cf87a95c0f8e9d3e4a38bcbd"
+source = "git+https://github.com/lexmount/moli.git?tag=v1.1.30#683a6faa1708841dcc7f6e641bf4b0f57d81489e"
 dependencies = [
  "encoding_rs",
  "moli-encoding",
@@ -2750,7 +2754,7 @@ dependencies = [
 [[package]]
 name = "moli-opfs"
 version = "0.1.0"
-source = "git+https://github.com/lexmount/moli.git?tag=v1.1.27#bb1ae62f4313c536cf87a95c0f8e9d3e4a38bcbd"
+source = "git+https://github.com/lexmount/moli.git?tag=v1.1.30#683a6faa1708841dcc7f6e641bf4b0f57d81489e"
 dependencies = [
  "moli-crypto",
  "parking_lot",
@@ -2763,7 +2767,7 @@ dependencies = [
 [[package]]
 name = "moli-owner-queue"
 version = "0.1.0"
-source = "git+https://github.com/lexmount/moli.git?tag=v1.1.27#bb1ae62f4313c536cf87a95c0f8e9d3e4a38bcbd"
+source = "git+https://github.com/lexmount/moli.git?tag=v1.1.30#683a6faa1708841dcc7f6e641bf4b0f57d81489e"
 dependencies = [
  "parking_lot",
  "tokio",
@@ -2772,7 +2776,7 @@ dependencies = [
 [[package]]
 name = "moli-page-types"
 version = "0.1.0"
-source = "git+https://github.com/lexmount/moli.git?tag=v1.1.27#bb1ae62f4313c536cf87a95c0f8e9d3e4a38bcbd"
+source = "git+https://github.com/lexmount/moli.git?tag=v1.1.30#683a6faa1708841dcc7f6e641bf4b0f57d81489e"
 dependencies = [
  "bitflags",
  "bytes",
@@ -2795,14 +2799,19 @@ dependencies = [
 [[package]]
 name = "moli-paint"
 version = "0.1.0"
-source = "git+https://github.com/lexmount/moli.git?tag=v1.1.27#bb1ae62f4313c536cf87a95c0f8e9d3e4a38bcbd"
+source = "git+https://github.com/lexmount/moli.git?tag=v1.1.30#683a6faa1708841dcc7f6e641bf4b0f57d81489e"
 dependencies = [
  "anyrender",
  "anyrender_svg",
  "anyrender_vello_cpu",
+ "glifo",
  "krilla",
  "moli-image",
  "moli-layout",
+ "moli-system-fonts",
+ "objc2-core-foundation",
+ "objc2-core-graphics",
+ "objc2-core-text",
  "peniko",
  "skrifa",
 ]
@@ -2810,7 +2819,7 @@ dependencies = [
 [[package]]
 name = "moli-parkable-image"
 version = "0.1.0"
-source = "git+https://github.com/lexmount/moli.git?tag=v1.1.27#bb1ae62f4313c536cf87a95c0f8e9d3e4a38bcbd"
+source = "git+https://github.com/lexmount/moli.git?tag=v1.1.30#683a6faa1708841dcc7f6e641bf4b0f57d81489e"
 dependencies = [
  "moli-disk-pool",
  "parking_lot",
@@ -2819,25 +2828,25 @@ dependencies = [
 [[package]]
 name = "moli-parser"
 version = "0.1.0"
-source = "git+https://github.com/lexmount/moli.git?tag=v1.1.27#bb1ae62f4313c536cf87a95c0f8e9d3e4a38bcbd"
+source = "git+https://github.com/lexmount/moli.git?tag=v1.1.30#683a6faa1708841dcc7f6e641bf4b0f57d81489e"
 dependencies = [
  "anyhow",
  "html5ever",
- "markup5ever 0.40.0",
+ "markup5ever",
  "moli-dom",
  "moli-fetch-types",
  "moli-page-types",
  "moli-script",
  "moli-stylesheet-blocking",
  "url",
- "xml5ever 0.40.1",
+ "xml5ever",
  "xmlparser",
 ]
 
 [[package]]
 name = "moli-protocol-cdp-defs"
 version = "0.1.0"
-source = "git+https://github.com/lexmount/moli.git?tag=v1.1.27#bb1ae62f4313c536cf87a95c0f8e9d3e4a38bcbd"
+source = "git+https://github.com/lexmount/moli.git?tag=v1.1.30#683a6faa1708841dcc7f6e641bf4b0f57d81489e"
 dependencies = [
  "strum",
 ]
@@ -2845,7 +2854,7 @@ dependencies = [
 [[package]]
 name = "moli-renderer-v8"
 version = "0.1.0"
-source = "git+https://github.com/lexmount/moli.git?tag=v1.1.27#bb1ae62f4313c536cf87a95c0f8e9d3e4a38bcbd"
+source = "git+https://github.com/lexmount/moli.git?tag=v1.1.30#683a6faa1708841dcc7f6e641bf4b0f57d81489e"
 dependencies = [
  "anyhow",
  "app_units",
@@ -2866,7 +2875,7 @@ dependencies = [
  "idna",
  "indexmap",
  "kurbo",
- "markup5ever 0.40.0",
+ "markup5ever",
  "moli-action-window",
  "moli-broadcast-channel",
  "moli-browser-profile",
@@ -2891,6 +2900,7 @@ dependencies = [
  "moli-image",
  "moli-import-map",
  "moli-indexeddb",
+ "moli-input",
  "moli-inspector-json",
  "moli-layout",
  "moli-local-executor",
@@ -2943,30 +2953,30 @@ dependencies = [
  "serde",
  "serde_json",
  "serde_v8",
+ "slotmap",
  "smallvec",
  "strum",
  "stylo",
  "stylo_dom",
- "stylo_static_prefs",
  "stylo_traits",
  "thiserror",
  "tokio",
  "tracing",
  "typed-num",
  "url",
+ "urlpattern",
  "uuid",
  "v8",
  "v_xmlescape",
  "wasm_dep_analyzer",
  "widestring",
- "xml5ever 0.39.0",
  "xmlparser",
 ]
 
 [[package]]
 name = "moli-script"
 version = "0.1.0"
-source = "git+https://github.com/lexmount/moli.git?tag=v1.1.27#bb1ae62f4313c536cf87a95c0f8e9d3e4a38bcbd"
+source = "git+https://github.com/lexmount/moli.git?tag=v1.1.30#683a6faa1708841dcc7f6e641bf4b0f57d81489e"
 dependencies = [
  "moli-page-types",
  "moli-web-mime",
@@ -2975,11 +2985,12 @@ dependencies = [
 [[package]]
 name = "moli-selector"
 version = "0.1.0"
-source = "git+https://github.com/lexmount/moli.git?tag=v1.1.27#bb1ae62f4313c536cf87a95c0f8e9d3e4a38bcbd"
+source = "git+https://github.com/lexmount/moli.git?tag=v1.1.30#683a6faa1708841dcc7f6e641bf4b0f57d81489e"
 dependencies = [
  "app_units",
  "cssparser",
  "euclid",
+ "icu_properties",
  "indexmap",
  "moli-css-parse",
  "moli-dom",
@@ -2996,12 +3007,12 @@ dependencies = [
 [[package]]
 name = "moli-session-history"
 version = "0.1.0"
-source = "git+https://github.com/lexmount/moli.git?tag=v1.1.27#bb1ae62f4313c536cf87a95c0f8e9d3e4a38bcbd"
+source = "git+https://github.com/lexmount/moli.git?tag=v1.1.30#683a6faa1708841dcc7f6e641bf4b0f57d81489e"
 
 [[package]]
 name = "moli-shared-worker"
 version = "0.1.0"
-source = "git+https://github.com/lexmount/moli.git?tag=v1.1.27#bb1ae62f4313c536cf87a95c0f8e9d3e4a38bcbd"
+source = "git+https://github.com/lexmount/moli.git?tag=v1.1.30#683a6faa1708841dcc7f6e641bf4b0f57d81489e"
 dependencies = [
  "moli-storage-key",
  "parking_lot",
@@ -3010,7 +3021,7 @@ dependencies = [
 [[package]]
 name = "moli-site"
 version = "0.1.0"
-source = "git+https://github.com/lexmount/moli.git?tag=v1.1.27#bb1ae62f4313c536cf87a95c0f8e9d3e4a38bcbd"
+source = "git+https://github.com/lexmount/moli.git?tag=v1.1.30#683a6faa1708841dcc7f6e641bf4b0f57d81489e"
 dependencies = [
  "moli-url",
  "psl-types",
@@ -3020,7 +3031,7 @@ dependencies = [
 [[package]]
 name = "moli-sqlite"
 version = "0.1.0"
-source = "git+https://github.com/lexmount/moli.git?tag=v1.1.27#bb1ae62f4313c536cf87a95c0f8e9d3e4a38bcbd"
+source = "git+https://github.com/lexmount/moli.git?tag=v1.1.30#683a6faa1708841dcc7f6e641bf4b0f57d81489e"
 dependencies = [
  "parking_lot",
  "rusqlite",
@@ -3031,7 +3042,7 @@ dependencies = [
 [[package]]
 name = "moli-storage-key"
 version = "0.1.0"
-source = "git+https://github.com/lexmount/moli.git?tag=v1.1.27#bb1ae62f4313c536cf87a95c0f8e9d3e4a38bcbd"
+source = "git+https://github.com/lexmount/moli.git?tag=v1.1.30#683a6faa1708841dcc7f6e641bf4b0f57d81489e"
 dependencies = [
  "moli-site",
  "moli-url",
@@ -3041,7 +3052,7 @@ dependencies = [
 [[package]]
 name = "moli-storage-service"
 version = "0.1.0"
-source = "git+https://github.com/lexmount/moli.git?tag=v1.1.27#bb1ae62f4313c536cf87a95c0f8e9d3e4a38bcbd"
+source = "git+https://github.com/lexmount/moli.git?tag=v1.1.30#683a6faa1708841dcc7f6e641bf4b0f57d81489e"
 dependencies = [
  "anyhow",
  "base64 0.22.1",
@@ -3061,17 +3072,17 @@ dependencies = [
 [[package]]
 name = "moli-streams"
 version = "0.1.0"
-source = "git+https://github.com/lexmount/moli.git?tag=v1.1.27#bb1ae62f4313c536cf87a95c0f8e9d3e4a38bcbd"
+source = "git+https://github.com/lexmount/moli.git?tag=v1.1.30#683a6faa1708841dcc7f6e641bf4b0f57d81489e"
 
 [[package]]
 name = "moli-structured-clone"
 version = "0.1.0"
-source = "git+https://github.com/lexmount/moli.git?tag=v1.1.27#bb1ae62f4313c536cf87a95c0f8e9d3e4a38bcbd"
+source = "git+https://github.com/lexmount/moli.git?tag=v1.1.30#683a6faa1708841dcc7f6e641bf4b0f57d81489e"
 
 [[package]]
 name = "moli-stylesheet-blocking"
 version = "0.1.0"
-source = "git+https://github.com/lexmount/moli.git?tag=v1.1.27#bb1ae62f4313c536cf87a95c0f8e9d3e4a38bcbd"
+source = "git+https://github.com/lexmount/moli.git?tag=v1.1.30#683a6faa1708841dcc7f6e641bf4b0f57d81489e"
 dependencies = [
  "futures-util",
  "moli-css-parse",
@@ -3089,7 +3100,7 @@ dependencies = [
 [[package]]
 name = "moli-svg"
 version = "0.1.0"
-source = "git+https://github.com/lexmount/moli.git?tag=v1.1.27#bb1ae62f4313c536cf87a95c0f8e9d3e4a38bcbd"
+source = "git+https://github.com/lexmount/moli.git?tag=v1.1.30#683a6faa1708841dcc7f6e641bf4b0f57d81489e"
 dependencies = [
  "kurbo",
  "moli-css-parse",
@@ -3099,17 +3110,20 @@ dependencies = [
 [[package]]
 name = "moli-system-fonts"
 version = "0.1.0"
-source = "git+https://github.com/lexmount/moli.git?tag=v1.1.27#bb1ae62f4313c536cf87a95c0f8e9d3e4a38bcbd"
+source = "git+https://github.com/lexmount/moli.git?tag=v1.1.30#683a6faa1708841dcc7f6e641bf4b0f57d81489e"
 dependencies = [
  "fontique",
+ "objc2-core-foundation",
+ "objc2-core-text",
  "parking_lot",
+ "write-fonts",
  "yeslogic-fontconfig-sys",
 ]
 
 [[package]]
 name = "moli-time"
 version = "0.1.0"
-source = "git+https://github.com/lexmount/moli.git?tag=v1.1.27#bb1ae62f4313c536cf87a95c0f8e9d3e4a38bcbd"
+source = "git+https://github.com/lexmount/moli.git?tag=v1.1.30#683a6faa1708841dcc7f6e641bf4b0f57d81489e"
 dependencies = [
  "time",
 ]
@@ -3117,12 +3131,12 @@ dependencies = [
 [[package]]
 name = "moli-trace"
 version = "0.1.0"
-source = "git+https://github.com/lexmount/moli.git?tag=v1.1.27#bb1ae62f4313c536cf87a95c0f8e9d3e4a38bcbd"
+source = "git+https://github.com/lexmount/moli.git?tag=v1.1.30#683a6faa1708841dcc7f6e641bf4b0f57d81489e"
 
 [[package]]
 name = "moli-url"
 version = "0.1.0"
-source = "git+https://github.com/lexmount/moli.git?tag=v1.1.27#bb1ae62f4313c536cf87a95c0f8e9d3e4a38bcbd"
+source = "git+https://github.com/lexmount/moli.git?tag=v1.1.30#683a6faa1708841dcc7f6e641bf4b0f57d81489e"
 dependencies = [
  "url",
 ]
@@ -3130,7 +3144,7 @@ dependencies = [
 [[package]]
 name = "moli-url-policy"
 version = "0.1.0"
-source = "git+https://github.com/lexmount/moli.git?tag=v1.1.27#bb1ae62f4313c536cf87a95c0f8e9d3e4a38bcbd"
+source = "git+https://github.com/lexmount/moli.git?tag=v1.1.30#683a6faa1708841dcc7f6e641bf4b0f57d81489e"
 dependencies = [
  "moli-url",
  "url",
@@ -3139,7 +3153,7 @@ dependencies = [
 [[package]]
 name = "moli-v8-init"
 version = "0.1.0"
-source = "git+https://github.com/lexmount/moli.git?tag=v1.1.27#bb1ae62f4313c536cf87a95c0f8e9d3e4a38bcbd"
+source = "git+https://github.com/lexmount/moli.git?tag=v1.1.30#683a6faa1708841dcc7f6e641bf4b0f57d81489e"
 dependencies = [
  "v8",
 ]
@@ -3147,7 +3161,7 @@ dependencies = [
 [[package]]
 name = "moli-v8-platform"
 version = "0.1.0"
-source = "git+https://github.com/lexmount/moli.git?tag=v1.1.27#bb1ae62f4313c536cf87a95c0f8e9d3e4a38bcbd"
+source = "git+https://github.com/lexmount/moli.git?tag=v1.1.30#683a6faa1708841dcc7f6e641bf4b0f57d81489e"
 dependencies = [
  "crossbeam-utils",
  "parking_lot",
@@ -3160,7 +3174,7 @@ dependencies = [
 [[package]]
 name = "moli-v8-util"
 version = "0.1.0"
-source = "git+https://github.com/lexmount/moli.git?tag=v1.1.27#bb1ae62f4313c536cf87a95c0f8e9d3e4a38bcbd"
+source = "git+https://github.com/lexmount/moli.git?tag=v1.1.30#683a6faa1708841dcc7f6e641bf4b0f57d81489e"
 dependencies = [
  "moli-inspector-json",
  "moli-web-errors",
@@ -3172,7 +3186,7 @@ dependencies = [
 [[package]]
 name = "moli-web-bot-auth"
 version = "0.1.0"
-source = "git+https://github.com/lexmount/moli.git?tag=v1.1.27#bb1ae62f4313c536cf87a95c0f8e9d3e4a38bcbd"
+source = "git+https://github.com/lexmount/moli.git?tag=v1.1.30#683a6faa1708841dcc7f6e641bf4b0f57d81489e"
 dependencies = [
  "anyhow",
  "base64 0.22.1",
@@ -3183,12 +3197,12 @@ dependencies = [
 [[package]]
 name = "moli-web-errors"
 version = "0.1.0"
-source = "git+https://github.com/lexmount/moli.git?tag=v1.1.27#bb1ae62f4313c536cf87a95c0f8e9d3e4a38bcbd"
+source = "git+https://github.com/lexmount/moli.git?tag=v1.1.30#683a6faa1708841dcc7f6e641bf4b0f57d81489e"
 
 [[package]]
 name = "moli-web-mime"
 version = "0.1.0"
-source = "git+https://github.com/lexmount/moli.git?tag=v1.1.27#bb1ae62f4313c536cf87a95c0f8e9d3e4a38bcbd"
+source = "git+https://github.com/lexmount/moli.git?tag=v1.1.30#683a6faa1708841dcc7f6e641bf4b0f57d81489e"
 dependencies = [
  "content_disposition",
  "data-url",
@@ -3201,7 +3215,7 @@ dependencies = [
 [[package]]
 name = "moli-web-storage"
 version = "0.1.0"
-source = "git+https://github.com/lexmount/moli.git?tag=v1.1.27#bb1ae62f4313c536cf87a95c0f8e9d3e4a38bcbd"
+source = "git+https://github.com/lexmount/moli.git?tag=v1.1.30#683a6faa1708841dcc7f6e641bf4b0f57d81489e"
 dependencies = [
  "anyhow",
  "moli-sqlite",
@@ -3213,7 +3227,7 @@ dependencies = [
 [[package]]
 name = "moli-webapi"
 version = "0.1.0"
-source = "git+https://github.com/lexmount/moli.git?tag=v1.1.27#bb1ae62f4313c536cf87a95c0f8e9d3e4a38bcbd"
+source = "git+https://github.com/lexmount/moli.git?tag=v1.1.30#683a6faa1708841dcc7f6e641bf4b0f57d81489e"
 dependencies = [
  "anyhow",
  "base64 0.22.1",
@@ -3249,7 +3263,7 @@ dependencies = [
 [[package]]
 name = "moli-webapi-declare"
 version = "0.1.0"
-source = "git+https://github.com/lexmount/moli.git?tag=v1.1.27#bb1ae62f4313c536cf87a95c0f8e9d3e4a38bcbd"
+source = "git+https://github.com/lexmount/moli.git?tag=v1.1.30#683a6faa1708841dcc7f6e641bf4b0f57d81489e"
 dependencies = [
  "moli-v8-util",
  "moli-webapi-declare-derive",
@@ -3259,7 +3273,7 @@ dependencies = [
 [[package]]
 name = "moli-webapi-declare-derive"
 version = "0.1.0"
-source = "git+https://github.com/lexmount/moli.git?tag=v1.1.27#bb1ae62f4313c536cf87a95c0f8e9d3e4a38bcbd"
+source = "git+https://github.com/lexmount/moli.git?tag=v1.1.30#683a6faa1708841dcc7f6e641bf4b0f57d81489e"
 dependencies = [
  "proc-macro2",
  "quote",
@@ -3269,7 +3283,7 @@ dependencies = [
 [[package]]
 name = "moli-webcrypto"
 version = "0.1.0"
-source = "git+https://github.com/lexmount/moli.git?tag=v1.1.27#bb1ae62f4313c536cf87a95c0f8e9d3e4a38bcbd"
+source = "git+https://github.com/lexmount/moli.git?tag=v1.1.30#683a6faa1708841dcc7f6e641bf4b0f57d81489e"
 dependencies = [
  "base64 0.22.1",
  "ed448-goldilocks",
@@ -3285,7 +3299,7 @@ dependencies = [
 [[package]]
 name = "moli-webidl"
 version = "0.1.0"
-source = "git+https://github.com/lexmount/moli.git?tag=v1.1.27#bb1ae62f4313c536cf87a95c0f8e9d3e4a38bcbd"
+source = "git+https://github.com/lexmount/moli.git?tag=v1.1.30#683a6faa1708841dcc7f6e641bf4b0f57d81489e"
 dependencies = [
  "moli-v8-util",
  "moli-webapi-declare",
@@ -3297,7 +3311,7 @@ dependencies = [
 [[package]]
 name = "moli-webidl-callback"
 version = "0.1.0"
-source = "git+https://github.com/lexmount/moli.git?tag=v1.1.27#bb1ae62f4313c536cf87a95c0f8e9d3e4a38bcbd"
+source = "git+https://github.com/lexmount/moli.git?tag=v1.1.30#683a6faa1708841dcc7f6e641bf4b0f57d81489e"
 dependencies = [
  "moli-v8-util",
  "v8",
@@ -3306,7 +3320,7 @@ dependencies = [
 [[package]]
 name = "moli-webidl-derive"
 version = "0.1.0"
-source = "git+https://github.com/lexmount/moli.git?tag=v1.1.27#bb1ae62f4313c536cf87a95c0f8e9d3e4a38bcbd"
+source = "git+https://github.com/lexmount/moli.git?tag=v1.1.30#683a6faa1708841dcc7f6e641bf4b0f57d81489e"
 dependencies = [
  "proc-macro2",
  "quote",
@@ -3316,7 +3330,7 @@ dependencies = [
 [[package]]
 name = "moli-webmcp"
 version = "0.1.0"
-source = "git+https://github.com/lexmount/moli.git?tag=v1.1.27#bb1ae62f4313c536cf87a95c0f8e9d3e4a38bcbd"
+source = "git+https://github.com/lexmount/moli.git?tag=v1.1.30#683a6faa1708841dcc7f6e641bf4b0f57d81489e"
 dependencies = [
  "indexmap",
  "moli-dom",
@@ -3328,7 +3342,7 @@ dependencies = [
 [[package]]
 name = "moli-websocket"
 version = "0.1.0"
-source = "git+https://github.com/lexmount/moli.git?tag=v1.1.27#bb1ae62f4313c536cf87a95c0f8e9d3e4a38bcbd"
+source = "git+https://github.com/lexmount/moli.git?tag=v1.1.30#683a6faa1708841dcc7f6e641bf4b0f57d81489e"
 dependencies = [
  "base64 0.22.1",
  "http",
@@ -3346,7 +3360,7 @@ dependencies = [
 [[package]]
 name = "moli-websocket-types"
 version = "0.1.0"
-source = "git+https://github.com/lexmount/moli.git?tag=v1.1.27#bb1ae62f4313c536cf87a95c0f8e9d3e4a38bcbd"
+source = "git+https://github.com/lexmount/moli.git?tag=v1.1.30#683a6faa1708841dcc7f6e641bf4b0f57d81489e"
 dependencies = [
  "moli-url",
  "url",
@@ -3355,7 +3369,7 @@ dependencies = [
 [[package]]
 name = "moli-window-features"
 version = "0.1.0"
-source = "git+https://github.com/lexmount/moli.git?tag=v1.1.27#bb1ae62f4313c536cf87a95c0f8e9d3e4a38bcbd"
+source = "git+https://github.com/lexmount/moli.git?tag=v1.1.30#683a6faa1708841dcc7f6e641bf4b0f57d81489e"
 dependencies = [
  "indexmap",
  "stylo",
@@ -3364,10 +3378,10 @@ dependencies = [
 [[package]]
 name = "moli-xpath"
 version = "0.1.0"
-source = "git+https://github.com/lexmount/moli.git?tag=v1.1.27#bb1ae62f4313c536cf87a95c0f8e9d3e4a38bcbd"
+source = "git+https://github.com/lexmount/moli.git?tag=v1.1.30#683a6faa1708841dcc7f6e641bf4b0f57d81489e"
 dependencies = [
  "log",
- "markup5ever 0.40.0",
+ "markup5ever",
 ]
 
 [[package]]
@@ -3482,6 +3496,16 @@ dependencies = [
 ]
 
 [[package]]
+name = "objc2-core-graphics"
+version = "0.3.2"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "e022c9d066895efa1345f8e33e584b9f958da2fd4cd116792e15e07e4720a807"
+dependencies = [
+ "bitflags",
+ "objc2-core-foundation",
+]
+
+[[package]]
 name = "objc2-core-text"
 version = "0.3.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -3489,6 +3513,7 @@ checksum = "0cde0dfb48d25d2b4862161a4d5fcc0e3c24367869ad306b0c9ec0073bfed92d"
 dependencies = [
  "bitflags",
  "objc2-core-foundation",
+ "objc2-core-graphics",
 ]
 
 [[package]]
@@ -3804,12 +3829,12 @@ dependencies = [
 [[package]]
 name = "parlance"
 version = "0.1.0"
-source = "git+https://github.com/lexmount/parley?rev=a18cfc3ba6638d44ff0d0c9ce7b0b3396b42e8cf#a18cfc3ba6638d44ff0d0c9ce7b0b3396b42e8cf"
+source = "git+https://github.com/lexmount/parley?rev=b456e278105eccf378fdbdb5cd1bcbffdc430c58#b456e278105eccf378fdbdb5cd1bcbffdc430c58"
 
 [[package]]
 name = "parley"
 version = "0.11.0"
-source = "git+https://github.com/lexmount/parley?rev=a18cfc3ba6638d44ff0d0c9ce7b0b3396b42e8cf#a18cfc3ba6638d44ff0d0c9ce7b0b3396b42e8cf"
+source = "git+https://github.com/lexmount/parley?rev=b456e278105eccf378fdbdb5cd1bcbffdc430c58#b456e278105eccf378fdbdb5cd1bcbffdc430c58"
 dependencies = [
  "fontique",
  "hashbrown 0.17.1",
@@ -3822,7 +3847,7 @@ dependencies = [
 [[package]]
 name = "parley_data"
 version = "0.11.0"
-source = "git+https://github.com/lexmount/parley?rev=a18cfc3ba6638d44ff0d0c9ce7b0b3396b42e8cf#a18cfc3ba6638d44ff0d0c9ce7b0b3396b42e8cf"
+source = "git+https://github.com/lexmount/parley?rev=b456e278105eccf378fdbdb5cd1bcbffdc430c58#b456e278105eccf378fdbdb5cd1bcbffdc430c58"
 dependencies = [
  "icu_collections",
  "icu_properties",
@@ -3831,12 +3856,12 @@ dependencies = [
 [[package]]
 name = "parley_emoji"
 version = "0.11.0"
-source = "git+https://github.com/lexmount/parley?rev=a18cfc3ba6638d44ff0d0c9ce7b0b3396b42e8cf#a18cfc3ba6638d44ff0d0c9ce7b0b3396b42e8cf"
+source = "git+https://github.com/lexmount/parley?rev=b456e278105eccf378fdbdb5cd1bcbffdc430c58#b456e278105eccf378fdbdb5cd1bcbffdc430c58"
 
 [[package]]
 name = "parley_engine"
 version = "0.11.0"
-source = "git+https://github.com/lexmount/parley?rev=a18cfc3ba6638d44ff0d0c9ce7b0b3396b42e8cf#a18cfc3ba6638d44ff0d0c9ce7b0b3396b42e8cf"
+source = "git+https://github.com/lexmount/parley?rev=b456e278105eccf378fdbdb5cd1bcbffdc430c58#b456e278105eccf378fdbdb5cd1bcbffdc430c58"
 dependencies = [
  "fontique",
  "harfrust",
@@ -3913,16 +3938,6 @@ dependencies = [
  "phf_macros 0.14.0",
  "phf_shared 0.14.0",
  "serde",
-]
-
-[[package]]
-name = "phf_codegen"
-version = "0.13.1"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "49aa7f9d80421bca176ca8dbfebe668cc7a2684708594ec9f3c0db0805d5d6e1"
-dependencies = [
- "phf_generator 0.13.1",
- "phf_shared 0.13.1",
 ]
 
 [[package]]
@@ -4229,9 +4244,9 @@ checksum = "6c20b6793b5c2fa6553b250154b78d6d0db37e72700ae35fad9387a46f487c97"
 
 [[package]]
 name = "roxmltree"
-version = "0.21.1"
+version = "0.21.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "f1964b10c76125c36f8afe190065a4bf9a87bf324842c05701330bba9f1cacbb"
+checksum = "9da7f59328b09405b181fee1018925fad50f157afb43c0c0f5c522c256dd5907"
 dependencies = [
  "memchr",
 ]
@@ -4330,6 +4345,15 @@ dependencies = [
 ]
 
 [[package]]
+name = "sanitize-filename"
+version = "0.6.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "bc984f4f9ceb736a7bb755c3e3bd17dc56370af2600c9780dcc48c66453da34d"
+dependencies = [
+ "regex",
+]
+
+[[package]]
 name = "schannel"
 version = "0.1.29"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -4367,7 +4391,7 @@ dependencies = [
 [[package]]
 name = "selectors"
 version = "0.41.0"
-source = "git+https://github.com/lexmount/stylo?rev=2bb31060e8ae64cb5a99abf342b86921b8db59c7#2bb31060e8ae64cb5a99abf342b86921b8db59c7"
+source = "git+https://github.com/lexmount/stylo?rev=2dda6aa11c17be6e7ec46036c1e4d2c62754ed0f#2dda6aa11c17be6e7ec46036c1e4d2c62754ed0f"
 dependencies = [
  "bitflags",
  "cssparser",
@@ -4474,7 +4498,7 @@ dependencies = [
 [[package]]
 name = "servo_arc"
 version = "0.5.0"
-source = "git+https://github.com/lexmount/stylo?rev=2bb31060e8ae64cb5a99abf342b86921b8db59c7#2bb31060e8ae64cb5a99abf342b86921b8db59c7"
+source = "git+https://github.com/lexmount/stylo?rev=2dda6aa11c17be6e7ec46036c1e4d2c62754ed0f#2dda6aa11c17be6e7ec46036c1e4d2c62754ed0f"
 dependencies = [
  "serde",
  "stable_deref_trait",
@@ -4668,18 +4692,6 @@ dependencies = [
 
 [[package]]
 name = "string_cache"
-version = "0.9.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "a18596f8c785a729f2819c0f6a7eae6ebeebdfffbfe4214ae6b087f690e31901"
-dependencies = [
- "new_debug_unreachable",
- "parking_lot",
- "phf_shared 0.13.1",
- "precomputed-hash",
-]
-
-[[package]]
-name = "string_cache"
 version = "0.11.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "ffa8a5dbe8b3f0bbe29d4c3225daafaeead63afdc1b65fc4c01a1384166038e6"
@@ -4689,18 +4701,6 @@ dependencies = [
  "phf_shared 0.14.0",
  "precomputed-hash",
  "serde",
-]
-
-[[package]]
-name = "string_cache_codegen"
-version = "0.6.1"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "585635e46db231059f76c5849798146164652513eb9e8ab2685939dd90f29b69"
-dependencies = [
- "phf_generator 0.13.1",
- "phf_shared 0.13.1",
- "proc-macro2",
- "quote",
 ]
 
 [[package]]
@@ -4745,7 +4745,7 @@ dependencies = [
 [[package]]
 name = "stylo"
 version = "0.22.0"
-source = "git+https://github.com/lexmount/stylo?rev=2bb31060e8ae64cb5a99abf342b86921b8db59c7#2bb31060e8ae64cb5a99abf342b86921b8db59c7"
+source = "git+https://github.com/lexmount/stylo?rev=2dda6aa11c17be6e7ec46036c1e4d2c62754ed0f#2dda6aa11c17be6e7ec46036c1e4d2c62754ed0f"
 dependencies = [
  "app_units",
  "arrayvec",
@@ -4779,7 +4779,7 @@ dependencies = [
  "smallbitvec",
  "smallvec",
  "static_assertions",
- "string_cache 0.11.0",
+ "string_cache",
  "strum",
  "strum_macros",
  "stylo_atoms",
@@ -4795,22 +4795,22 @@ dependencies = [
  "url",
  "void",
  "walkdir",
- "web_atoms 0.3.0",
+ "web_atoms",
 ]
 
 [[package]]
 name = "stylo_atoms"
 version = "0.22.0"
-source = "git+https://github.com/lexmount/stylo?rev=2bb31060e8ae64cb5a99abf342b86921b8db59c7#2bb31060e8ae64cb5a99abf342b86921b8db59c7"
+source = "git+https://github.com/lexmount/stylo?rev=2dda6aa11c17be6e7ec46036c1e4d2c62754ed0f#2dda6aa11c17be6e7ec46036c1e4d2c62754ed0f"
 dependencies = [
- "string_cache 0.11.0",
- "string_cache_codegen 0.11.2",
+ "string_cache",
+ "string_cache_codegen",
 ]
 
 [[package]]
 name = "stylo_derive"
 version = "0.22.0"
-source = "git+https://github.com/lexmount/stylo?rev=2bb31060e8ae64cb5a99abf342b86921b8db59c7#2bb31060e8ae64cb5a99abf342b86921b8db59c7"
+source = "git+https://github.com/lexmount/stylo?rev=2dda6aa11c17be6e7ec46036c1e4d2c62754ed0f#2dda6aa11c17be6e7ec46036c1e4d2c62754ed0f"
 dependencies = [
  "darling",
  "proc-macro2",
@@ -4822,7 +4822,7 @@ dependencies = [
 [[package]]
 name = "stylo_dom"
 version = "0.22.0"
-source = "git+https://github.com/lexmount/stylo?rev=2bb31060e8ae64cb5a99abf342b86921b8db59c7#2bb31060e8ae64cb5a99abf342b86921b8db59c7"
+source = "git+https://github.com/lexmount/stylo?rev=2dda6aa11c17be6e7ec46036c1e4d2c62754ed0f#2dda6aa11c17be6e7ec46036c1e4d2c62754ed0f"
 dependencies = [
  "bitflags",
  "stylo_malloc_size_of",
@@ -4831,7 +4831,7 @@ dependencies = [
 [[package]]
 name = "stylo_malloc_size_of"
 version = "0.22.0"
-source = "git+https://github.com/lexmount/stylo?rev=2bb31060e8ae64cb5a99abf342b86921b8db59c7#2bb31060e8ae64cb5a99abf342b86921b8db59c7"
+source = "git+https://github.com/lexmount/stylo?rev=2dda6aa11c17be6e7ec46036c1e4d2c62754ed0f#2dda6aa11c17be6e7ec46036c1e4d2c62754ed0f"
 dependencies = [
  "app_units",
  "cssparser",
@@ -4841,7 +4841,7 @@ dependencies = [
  "servo_arc",
  "smallbitvec",
  "smallvec",
- "string_cache 0.11.0",
+ "string_cache",
  "thin-vec",
  "void",
 ]
@@ -4849,7 +4849,7 @@ dependencies = [
 [[package]]
 name = "stylo_static_prefs"
 version = "0.22.0"
-source = "git+https://github.com/lexmount/stylo?rev=2bb31060e8ae64cb5a99abf342b86921b8db59c7#2bb31060e8ae64cb5a99abf342b86921b8db59c7"
+source = "git+https://github.com/lexmount/stylo?rev=2dda6aa11c17be6e7ec46036c1e4d2c62754ed0f#2dda6aa11c17be6e7ec46036c1e4d2c62754ed0f"
 dependencies = [
  "toml",
 ]
@@ -4868,7 +4868,7 @@ dependencies = [
 [[package]]
 name = "stylo_traits"
 version = "0.22.0"
-source = "git+https://github.com/lexmount/stylo?rev=2bb31060e8ae64cb5a99abf342b86921b8db59c7#2bb31060e8ae64cb5a99abf342b86921b8db59c7"
+source = "git+https://github.com/lexmount/stylo?rev=2dda6aa11c17be6e7ec46036c1e4d2c62754ed0f#2dda6aa11c17be6e7ec46036c1e4d2c62754ed0f"
 dependencies = [
  "app_units",
  "bitflags",
@@ -4955,7 +4955,7 @@ dependencies = [
 [[package]]
 name = "taffy"
 version = "0.15.0"
-source = "git+https://github.com/ldm0/taffy?rev=0a337871fa44db7d48571b06668f92737eefa8c2#0a337871fa44db7d48571b06668f92737eefa8c2"
+source = "git+https://github.com/ldm0/taffy?rev=561ad976de97e764399cd8b4007aae0a082a64a9#561ad976de97e764399cd8b4007aae0a082a64a9"
 dependencies = [
  "serde",
  "slotmap",
@@ -5147,20 +5147,20 @@ checksum = "1f3ccbac311fea05f86f61904b462b55fb3df8837a366dfc601a0161d0532f20"
 [[package]]
 name = "to_shmem"
 version = "0.6.0"
-source = "git+https://github.com/lexmount/stylo?rev=2bb31060e8ae64cb5a99abf342b86921b8db59c7#2bb31060e8ae64cb5a99abf342b86921b8db59c7"
+source = "git+https://github.com/lexmount/stylo?rev=2dda6aa11c17be6e7ec46036c1e4d2c62754ed0f#2dda6aa11c17be6e7ec46036c1e4d2c62754ed0f"
 dependencies = [
  "cssparser",
  "servo_arc",
  "smallbitvec",
  "smallvec",
- "string_cache 0.11.0",
+ "string_cache",
  "thin-vec",
 ]
 
 [[package]]
 name = "to_shmem_derive"
 version = "0.2.0"
-source = "git+https://github.com/lexmount/stylo?rev=2bb31060e8ae64cb5a99abf342b86921b8db59c7#2bb31060e8ae64cb5a99abf342b86921b8db59c7"
+source = "git+https://github.com/lexmount/stylo?rev=2dda6aa11c17be6e7ec46036c1e4d2c62754ed0f#2dda6aa11c17be6e7ec46036c1e4d2c62754ed0f"
 dependencies = [
  "darling",
  "proc-macro2",
@@ -5435,6 +5435,17 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "daf8dba3b7eb870caf1ddeed7bc9d2a049f3cfdfae7cb521b087cc33ae4c49da"
 
 [[package]]
+name = "urlpattern"
+version = "0.6.0"
+source = "git+https://github.com/lexmount/rust-urlpattern?rev=0cb2793ad3e6bc809fb3a2ff16075d6393dca056#0cb2793ad3e6bc809fb3a2ff16075d6393dca056"
+dependencies = [
+ "icu_properties",
+ "regex",
+ "serde",
+ "url",
+]
+
+[[package]]
 name = "usvg"
 version = "0.48.1"
 source = "git+https://github.com/lexmount/resvg?rev=a137793a5749c27862b724eef60c4734526b14a0#a137793a5749c27862b724eef60c4734526b14a0"
@@ -5448,7 +5459,7 @@ dependencies = [
  "kurbo",
  "log",
  "pico-args",
- "roxmltree 0.21.1",
+ "roxmltree 0.21.2",
  "simplecss",
  "siphasher",
  "skrifa",
@@ -5482,7 +5493,7 @@ checksum = "ddd74a9687298c6858e9b88ec8935ec45d22e8fd5e6394fa1bd4e99a87789c76"
 [[package]]
 name = "v8"
 version = "152.2.0"
-source = "git+https://github.com/lexmount/moli.git?tag=v1.1.27#bb1ae62f4313c536cf87a95c0f8e9d3e4a38bcbd"
+source = "git+https://github.com/lexmount/moli.git?tag=v1.1.30#683a6faa1708841dcc7f6e641bf4b0f57d81489e"
 dependencies = [
  "bindgen 0.72.1",
  "bitflags",
@@ -5653,26 +5664,14 @@ dependencies = [
 
 [[package]]
 name = "web_atoms"
-version = "0.2.3"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "57a9779e9f04d2ac1ce317aee707aa2f6b773afba7b931222bff6983843b1576"
-dependencies = [
- "phf 0.13.1",
- "phf_codegen 0.13.1",
- "string_cache 0.9.0",
- "string_cache_codegen 0.6.1",
-]
-
-[[package]]
-name = "web_atoms"
 version = "0.3.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "7572660c8890448ba236b7376f27e389c6a7e1c70195622faced601f855c0ada"
 dependencies = [
  "phf 0.14.0",
- "phf_codegen 0.14.0",
- "string_cache 0.11.0",
- "string_cache_codegen 0.11.2",
+ "phf_codegen",
+ "string_cache",
+ "string_cache_codegen",
 ]
 
 [[package]]
@@ -5990,21 +5989,11 @@ dependencies = [
 
 [[package]]
 name = "xml5ever"
-version = "0.39.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "5ab627f34ff61b80d756180d556f9c68801d836d271b3b8c094504ceca69d221"
-dependencies = [
- "log",
- "markup5ever 0.39.0",
-]
-
-[[package]]
-name = "xml5ever"
 version = "0.40.1"
 source = "git+https://github.com/lexmount/html5ever?rev=4574311c63e79bba7d4ddb98cb0562d8dad499ee#4574311c63e79bba7d4ddb98cb0562d8dad499ee"
 dependencies = [
  "log",
- "markup5ever 0.40.0",
+ "markup5ever",
 ]
 
 [[package]]
