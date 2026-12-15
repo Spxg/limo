@@ -7,7 +7,7 @@ edition = "2024"
 anyhow = { version = "1.0.100", default-features = false, features = ["std"] }
 axum = { version = "0.8.6", default-features = false, features = ["http1", "tokio"] }
 clap = { version = "4.5.39", default-features = false, features = ["std", "derive", "help", "usage", "error-context"] }
-moli-core = { git = "https://github.com/lexmount/moli.git", tag = "v1.1.30", default-features = false }
+moli-core = { git = "https://github.com/lexmount/moli.git", tag = "v1.1.32", default-features = false }
 oxc_allocator = { version = "0.127.0", default-features = false }
 oxc_parser = { version = "0.127.0", default-features = false }
 oxc_span = { version = "0.127.0", default-features = false }
@@ -36,30 +36,30 @@ glifo = { git = "https://github.com/ldm0/vello", rev = "1f3376b102ca9a0950221f3d
 vello_common = { git = "https://github.com/ldm0/vello", rev = "1f3376b102ca9a0950221f3df09316c4ef1299ba" }
 # Share AWS-LC 0.46 with aws-lc-rs until upstream openssl-sys updates its backend.
 openssl-sys = { git = "https://github.com/lexmount/rust-openssl", rev = "4497b245b09660f838dd00750616929b4cfe52ba" }
-parley = { git = "https://github.com/lexmount/parley", rev = "b456e278105eccf378fdbdb5cd1bcbffdc430c58" }
-fontique = { git = "https://github.com/lexmount/parley", rev = "b456e278105eccf378fdbdb5cd1bcbffdc430c58" }
+parley = { git = "https://github.com/lexmount/parley", rev = "4d65ba4b8de4c7bb815b683d3dd66e78ddd46731" }
+fontique = { git = "https://github.com/lexmount/parley", rev = "4d65ba4b8de4c7bb815b683d3dd66e78ddd46731" }
 # Share fontations between shaping, raster rendering and PDF font subsetting.
 subsetter = { git = "https://github.com/lexmount/subsetter", rev = "8d3815245835af309559c3b4a872d6a0a54913a9" }
 url = { git = "https://github.com/lexmount/rust-url", rev = "ca9fcad2b99f20c30c28a618ad78410f6fd31161" }
 idna = { git = "https://github.com/lexmount/rust-url", rev = "ca9fcad2b99f20c30c28a618ad78410f6fd31161" }
 xml5ever = { git = "https://github.com/lexmount/html5ever", rev = "4574311c63e79bba7d4ddb98cb0562d8dad499ee" }
-curl = { git = "https://github.com/lexmount/curl-rust", rev = "0392e12475d8d1160d4cae07c172cac02797cc25" }
-curl-sys = { git = "https://github.com/lexmount/curl-rust", rev = "0392e12475d8d1160d4cae07c172cac02797cc25" }
+# Share the SIMD runtime with moli-renderer-v8's XML escaper.
+v_htmlescape = { git = "https://github.com/lexmount/v_escape", rev = "d30e780f4d498ffae80e836bc046501f6dfde47a" }
+curl = { git = "https://github.com/lexmount/curl-rust", rev = "9001bf8ca19e78e7169af36d15a67d6321b40c57" }
+curl-sys = { git = "https://github.com/lexmount/curl-rust", rev = "9001bf8ca19e78e7169af36d15a67d6321b40c57" }
 cookie = { git = "https://github.com/ldm0/cookie-rs", branch = "priority" }
-v8 = { git = "https://github.com/lexmount/moli.git", tag = "v1.1.30" }
-deno_v8 = { git = "https://github.com/lexmount/moli.git", tag = "v1.1.30" }
-selectors = { git = "https://github.com/lexmount/stylo", rev = "2dda6aa11c17be6e7ec46036c1e4d2c62754ed0f" }
-servo_arc = { git = "https://github.com/lexmount/stylo", rev = "2dda6aa11c17be6e7ec46036c1e4d2c62754ed0f" }
-stylo = { git = "https://github.com/lexmount/stylo", rev = "2dda6aa11c17be6e7ec46036c1e4d2c62754ed0f" }
-stylo_atoms = { git = "https://github.com/lexmount/stylo", rev = "2dda6aa11c17be6e7ec46036c1e4d2c62754ed0f" }
-stylo_dom = { git = "https://github.com/lexmount/stylo", rev = "2dda6aa11c17be6e7ec46036c1e4d2c62754ed0f" }
-stylo_static_prefs = { git = "https://github.com/lexmount/stylo", rev = "2dda6aa11c17be6e7ec46036c1e4d2c62754ed0f" }
-stylo_traits = { git = "https://github.com/lexmount/stylo", rev = "2dda6aa11c17be6e7ec46036c1e4d2c62754ed0f" }
+v8 = { git = "https://github.com/lexmount/moli.git", tag = "v1.1.32" }
+deno_v8 = { git = "https://github.com/lexmount/moli.git", tag = "v1.1.32" }
+selectors = { git = "https://github.com/lexmount/stylo", rev = "f1a19a65d73dd22e1054d31864641314b2384617" }
+servo_arc = { git = "https://github.com/lexmount/stylo", rev = "f1a19a65d73dd22e1054d31864641314b2384617" }
+stylo = { git = "https://github.com/lexmount/stylo", rev = "f1a19a65d73dd22e1054d31864641314b2384617" }
+stylo_atoms = { git = "https://github.com/lexmount/stylo", rev = "f1a19a65d73dd22e1054d31864641314b2384617" }
+stylo_dom = { git = "https://github.com/lexmount/stylo", rev = "f1a19a65d73dd22e1054d31864641314b2384617" }
+stylo_static_prefs = { git = "https://github.com/lexmount/stylo", rev = "f1a19a65d73dd22e1054d31864641314b2384617" }
+stylo_traits = { git = "https://github.com/lexmount/stylo", rev = "f1a19a65d73dd22e1054d31864641314b2384617" }
 svgtypes = { git = "https://github.com/lexmount/svgtypes", rev = "520374d714d69f8e2dc93c81a9d6be559ecde3ff" }
-# Preserve original SVG selector inputs and collect unclipped source geometry.
-usvg = { git = "https://github.com/lexmount/resvg", rev = "a137793a5749c27862b724eef60c4734526b14a0" }
-taffy = { git = "https://github.com/ldm0/taffy", rev = "561ad976de97e764399cd8b4007aae0a082a64a9" }
+taffy = { git = "https://github.com/lexmount/taffy", rev = "fee650353dbc5953d9ddee9cd00f1bd66faade2e" }
 
 [patch."https://github.com/DioxusLabs/taffy"]
-taffy = { git = "https://github.com/ldm0/taffy", rev = "561ad976de97e764399cd8b4007aae0a082a64a9" }
+taffy = { git = "https://github.com/lexmount/taffy", rev = "fee650353dbc5953d9ddee9cd00f1bd66faade2e" }
 
